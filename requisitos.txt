@@ -1,0 +1,9 @@
+torch
+diffusers
+transformers
+gradio
+pyttsx3
+pydub
+ffmpeg-python
+opencv-python-headless
+simswap
